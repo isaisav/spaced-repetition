@@ -1,0 +1,1 @@
+ALTER TABLE "card_state" ALTER COLUMN "next_review" SET DEFAULT now();
